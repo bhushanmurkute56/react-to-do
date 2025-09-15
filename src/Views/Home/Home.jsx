@@ -7,7 +7,7 @@ function Home() {
   const [todos, setTodos] = useState([]);
 
   const loadTodos = async () => {
-    const response = await axios.get("http://localhost:5876/todos");
+    const response = await axios.get(`${import.meta.env.VITE_API_URL}/todos`);
     setTodos(response.data.data);
   };
 
@@ -16,7 +16,7 @@ function Home() {
   }, []);
 
   const deleteTodos = async(id) => {
-    const response = await axios.delete(`http://localhost:5876/todos/${id}`);
+    const response = await axios.delete(`${import.meta.env.VITE_API_URL}/todos/${id}`);
     if(response) {
     alert(response.data.message);
     loadTodos();

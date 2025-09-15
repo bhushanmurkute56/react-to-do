@@ -16,7 +16,7 @@ function NewToDo() {
     const [emojiPickerOpen, setEmojiPickerOpen] = useState(false);
 
     const Addtodo = async () => {
-      const response = await axios.post(`http://localhost:5876/todos`, todoData);
+      const response = await axios.post(`${import.meta.env.VITE_API_URL}/todos`, todoData);
 
       if(response.data.message){
         alert(response.data.message);
