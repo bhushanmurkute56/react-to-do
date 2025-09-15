@@ -1,0 +1,49 @@
+.todo-card {
+  border: 1px solid #ccc;
+  margin: 20px;
+  padding: 5px 20px;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.todo-icon {
+  font-size: 30px;
+}
+
+.todo-priority {
+  background-color: black;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 50px;
+  font-size: small;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  min-width: 50px;
+  text-align: center;
+}
+
+.todo-created-at{
+  position: absolute;
+  bottom: 0px;
+  right: 0px;
+}
+
+.todo-done {
+  color: grey;
+  text-decoration: line-through;
+}
+
+.fab{
+  position: absolute;
+  bottom: 40px;
+  right: 40px;
+  padding: 10px 20px;
+  background-color: black;
+  color: white;
+  border-radius: 5px;
+  text-decoration: none;
+}
